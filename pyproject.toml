@@ -3,9 +3,9 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "floorplan-eval"
+name = "ritn3d-floorplan-eval"
 version = "0.1.0"
-description = "Evaluation toolkit for floor plan detection models — IoU on walls, F1 on doors/windows, room matching, standard report formats."
+description = "Evaluation toolkit for floor plan detection models — IoU on walls, F1 on doors/windows, room matching, standard report formats. By the Ritn3D team."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
