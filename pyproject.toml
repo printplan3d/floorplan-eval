@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "floorplan-eval"
+version = "0.1.0"
+description = "Evaluation toolkit for floor plan detection models — IoU on walls, F1 on doors/windows, room matching, standard report formats."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ritn3D Team" }]
+keywords = [
+    "floor-plan",
+    "floorplan",
+    "evaluation",
+    "metrics",
+    "iou",
+    "benchmark",
+    "computer-vision",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = [
+    "numpy>=1.24",
+    "shapely>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-cov"]
+
+[project.urls]
+Homepage = "https://github.com/printplan3d/floorplan-eval"
+Issues = "https://github.com/printplan3d/floorplan-eval/issues"
+
+[project.scripts]
+floorplan-eval = "floorplan_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
